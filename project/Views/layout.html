@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{page_title}} - BeasiswaKu</title>
+    <style>
+        :root {
+            --bg: #f7f5f0;
+            --surface: #ffffff;
+            --surface-soft: #f2efe9;
+            --text: #27272a;
+            --muted: #71717a;
+            --border: #e4e1da;
+            --gray-900: #27272a;
+            --gray-700: #3f3f46;
+            --gray-600: #52525b;
+            --gray-200: #e4e4e7;
+            --gray-100: #f4f4f5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 36px 20px 64px;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 940px;
+            margin: 0 auto;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 14px 20px;
+            margin-bottom: 24px;
+        }
+
+        .brand {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            letter-spacing: -0.02em;
+        }
+
+        .brand span {
+            font-weight: 400;
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-left: 6px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            padding: 7px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--gray-600);
+            font-weight: 600;
+            font-size: 0.9rem;
+            background: transparent;
+            border: 1px solid transparent;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        nav a:hover {
+            background: var(--surface-soft);
+            color: var(--gray-900);
+        }
+
+        nav a.active {
+            background: var(--gray-700);
+            color: #ffffff;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 28px;
+        }
+
+        .page-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            letter-spacing: -0.015em;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 9px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.88rem;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .btn-primary {
+            background: var(--gray-700);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background: var(--gray-900);
+        }
+
+        .btn-secondary {
+            background: var(--surface-soft);
+            color: var(--gray-700);
+            border-color: var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gray-200);
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.92rem;
+        }
+
+        th {
+            background: var(--surface-soft);
+            color: var(--gray-600);
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        tbody tr:hover {
+            background: #faf9f6;
+        }
+
+        .empty-row {
+            text-align: center;
+            color: var(--muted);
+            padding: 24px;
+        }
+
+        .text-muted {
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        .badge,
+        .badge-dark,
+        .badge-muted {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+        }
+
+        .badge {
+            background: var(--surface-soft);
+            color: var(--gray-700);
+            border: 1px solid var(--border);
+        }
+
+        .badge-dark {
+            background: var(--gray-700);
+            color: #ffffff;
+        }
+
+        .badge-muted {
+            background: var(--gray-100);
+            color: var(--muted);
+            border: 1px solid var(--gray-200);
+        }
+
+        .action-link {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.82rem;
+            margin-right: 6px;
+            border: 1px solid var(--border);
+            transition: background-color 0.15s ease;
+        }
+
+        .action-edit {
+            background: var(--surface-soft);
+            color: var(--gray-900);
+        }
+
+        .action-edit:hover {
+            background: var(--gray-200);
+        }
+
+        .action-delete {
+            background: #ffffff;
+            color: var(--gray-600);
+        }
+
+        .action-delete:hover {
+            background: var(--gray-100);
+            color: var(--gray-900);
+        }
+
+        form {
+            max-width: 460px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            color: var(--gray-700);
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.94rem;
+            font-family: inherit;
+            color: var(--text);
+            background: #fcfbf8;
+            transition: border-color 0.15s ease, background-color 0.15s ease;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            background: #ffffff;
+            border-color: var(--gray-600);
+        }
+
+        .form-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 4px;
+        }
+
+        button[type="submit"] {
+            padding: 9px 20px;
+            border: none;
+            border-radius: 8px;
+            background: var(--gray-700);
+            color: #ffffff;
+            font-family: inherit;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: background-color 0.15s ease;
+        }
+
+        button[type="submit"]:hover {
+            background: var(--gray-900);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="brand">BeasiswaKu <span>Pendataan Beasiswa</span></div>
+            <div class="nav-links">
+                <a class="{{nav_penyelenggara_active}}" href="index.php?entity=penyelenggara">Penyelenggara</a>
+                <a class="{{nav_beasiswa_active}}" href="index.php?entity=beasiswa">Beasiswa</a>
+                <a class="{{nav_mahasiswa_active}}" href="index.php?entity=mahasiswa">Mahasiswa</a>
+                <a class="{{nav_pendaftaran_active}}" href="index.php?entity=pendaftaran">Pendaftaran</a>
+            </div>
+        </nav>
+
+        <main class="card">
+            {{content}}
+        </main>
+    </div>
+</body>
+
+</html>

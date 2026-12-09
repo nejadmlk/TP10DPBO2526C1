@@ -1,0 +1,31 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="id_mahasiswa">Mahasiswa:</label>
+        <select id="id_mahasiswa" name="id_mahasiswa" required>
+            <option value="">Pilih Mahasiswa</option>
+            {{mahasiswa_options}}
+        </select>
+    </div>
+    <div>
+        <label for="id_beasiswa">Program Beasiswa:</label>
+        <select id="id_beasiswa" name="id_beasiswa" required>
+            <option value="">Pilih Program Beasiswa</option>
+            {{beasiswa_options}}
+        </select>
+    </div>
+    <div>
+        <label for="tanggal_daftar">Tanggal Daftar:</label>
+        <input id="tanggal_daftar" type="date" name="tanggal_daftar" value="{{tanggal_daftar}}" required>
+    </div>
+    <div>
+        <label for="status_seleksi">Status Seleksi:</label>
+        <select id="status_seleksi" name="status_seleksi" required>
+            {{status_options}}
+        </select>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=pendaftaran&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

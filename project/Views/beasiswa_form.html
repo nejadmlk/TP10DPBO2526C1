@@ -1,0 +1,26 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="id_penyelenggara">Penyelenggara:</label>
+        <select id="id_penyelenggara" name="id_penyelenggara" required>
+            <option value="">Pilih Penyelenggara</option>
+            {{penyelenggara_options}}
+        </select>
+    </div>
+    <div>
+        <label for="nama_beasiswa">Nama Beasiswa:</label>
+        <input id="nama_beasiswa" type="text" name="nama_beasiswa" value="{{nama_beasiswa}}" required>
+    </div>
+    <div>
+        <label for="nominal_bantuan">Nominal Bantuan (Rp):</label>
+        <input id="nominal_bantuan" type="number" name="nominal_bantuan" value="{{nominal_bantuan}}" min="0" required>
+    </div>
+    <div>
+        <label for="kuota">Kuota Penerima:</label>
+        <input id="kuota" type="number" name="kuota" value="{{kuota}}" min="1" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=beasiswa&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

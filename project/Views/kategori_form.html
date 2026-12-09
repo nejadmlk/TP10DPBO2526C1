@@ -1,0 +1,15 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="nama_kategori">Nama Kategori:</label>
+        <input id="nama_kategori" type="text" name="nama_kategori" value="{{nama_kategori}}" required>
+    </div>
+    <div>
+        <label for="kode_rak">Kode Rak:</label>
+        <input id="kode_rak" type="text" name="kode_rak" value="{{kode_rak}}" placeholder="Contoh: RAK-A1" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=kategori&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

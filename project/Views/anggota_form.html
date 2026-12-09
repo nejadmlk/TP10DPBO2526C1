@@ -1,0 +1,19 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="nama_anggota">Nama Anggota:</label>
+        <input id="nama_anggota" type="text" name="nama_anggota" value="{{nama_anggota}}" required>
+    </div>
+    <div>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" value="{{email}}" required>
+    </div>
+    <div>
+        <label for="no_telepon">No. Telepon:</label>
+        <input id="no_telepon" type="text" name="no_telepon" value="{{no_telepon}}" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=anggota&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

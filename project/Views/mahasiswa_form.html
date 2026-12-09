@@ -1,0 +1,23 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="nim">NIM:</label>
+        <input id="nim" type="text" name="nim" value="{{nim}}" required>
+    </div>
+    <div>
+        <label for="nama_mahasiswa">Nama Mahasiswa:</label>
+        <input id="nama_mahasiswa" type="text" name="nama_mahasiswa" value="{{nama_mahasiswa}}" required>
+    </div>
+    <div>
+        <label for="program_studi">Program Studi:</label>
+        <input id="program_studi" type="text" name="program_studi" value="{{program_studi}}" required>
+    </div>
+    <div>
+        <label for="ipk">IPK:</label>
+        <input id="ipk" type="number" name="ipk" value="{{ipk}}" step="0.01" min="0" max="4" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=mahasiswa&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>

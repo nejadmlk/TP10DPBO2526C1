@@ -1,0 +1,22 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="nama_penyelenggara">Nama Penyelenggara:</label>
+        <input id="nama_penyelenggara" type="text" name="nama_penyelenggara" value="{{nama_penyelenggara}}" required>
+    </div>
+    <div>
+        <label for="jenis_instansi">Jenis Instansi:</label>
+        <select id="jenis_instansi" name="jenis_instansi" required>
+            <option value="">Pilih Jenis Instansi</option>
+            {{jenis_options}}
+        </select>
+    </div>
+    <div>
+        <label for="kontak">Kontak (Email / Telp):</label>
+        <input id="kontak" type="text" name="kontak" value="{{kontak}}" required>
+    </div>
+    <div class="form-actions">
+        <button type="submit">Simpan</button>
+        <a href="index.php?entity=penyelenggara&action=list" class="btn btn-secondary">Batal</a>
+    </div>
+</form>
