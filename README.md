@@ -8,8 +8,11 @@ C:.
 │   README.md
 │
 ├───dokumentasi
-│       .gitkeep
-│       uml_beasiswaku.drawio
+│       beasiswa.gif
+|       design.png
+|       mahasiswa.gif
+|       pendaftaran.gif
+|       penyelenggara.gif
 │
 └───project
     │   index.php
@@ -126,21 +129,19 @@ Program ini menggunakan database MySQL dengan nama **`beasiswaku`** yang memilik
 
 ### Desain Framework
 
-File sumber diagram UML Draw.io tersedia di [`dokumentasi/uml_beasiswaku.drawio`](dokumentasi/uml_beasiswaku.drawio).
-
-<img src="dokumentasi/Diagram.png" width="100%">
+<img src="dokumentasi/design.png" width="100%">
 
 
 # Dokumentasi
 
 ## Page Penyelenggara
-<img src="dokumentasi/Page Penyelenggara.gif" width="100%">
+<img src="dokumentasi/penyelenggara.gif" width="100%">
 
 ## Page Beasiswa
-<img src="dokumentasi/Page Beasiswa.gif" width="100%">
+<img src="dokumentasi/beasiswa.gif" width="100%">
 
 ## Page Mahasiswa
-<img src="dokumentasi/Page Mahasiswa.gif" width="100%">
+<img src="dokumentasi/mahasiswa.gif" width="100%">
 
 ## Page Pendaftaran
-<img src="dokumentasi/Page Pendaftaran.gif" width="100%">
+<img src="dokumentasi/pendaftaran.gif" width="100%">
